@@ -1,0 +1,9 @@
+wavelength_nm,frequency,received_power_dbm,attenuation_db
+1310,Continuous Wave,-9.07,2.07
+1310,270 Hz,-12.10,5.10
+1310,1 kHz,-12.47,5.47
+1310,2 kHz,-12.10,5.10
+1550,Continuous Wave,-8.93,1.93
+1550,270 Hz,-11.93,4.93
+1550,1 kHz,-11.96,4.96
+1550,2 kHz,-11.93,4.93

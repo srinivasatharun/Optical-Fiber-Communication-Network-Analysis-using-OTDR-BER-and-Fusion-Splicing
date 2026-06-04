@@ -1,0 +1,8 @@
+event_id,event_type,approx_distance_m,description
+1,Dead zone,0,Initial launch connector reflection/backscatter close to OTDR
+2,Fresnel reflection,E point,Reflection at launch fiber connector/interface
+3,Splice event,25,Observed splice/attenuation step in averaged OTDR trace
+4,Splice event,48,Observed splice/attenuation step in averaged OTDR trace
+5,Fresnel reflection,A point,End reflection at fiber interface
+6,Ghost reflection,unknown,Reflection artifact without real loss event
+7,Fiber break,behind green drum E,Sudden drop after final peak indicating fiber cut/break
